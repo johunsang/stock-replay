@@ -21,9 +21,9 @@
 
 ## 영상으로 따라 하기
 
-[![실제 브라우저에서 익절 5%와 10% 공식을 담고 비교하는 영상 미리보기. 클릭하면 전체 MP4가 열립니다.](docs/images/tutorial-preview.gif)](docs/media/strategy-comparison.mp4)
+[![실제 브라우저에서 익절 5%와 10% 공식을 담고 비교하는 영상 미리보기. 클릭하면 영상 시청 페이지가 열립니다.](docs/images/tutorial-preview.gif)](https://johunsang.github.io/stock-replay/#compare)
 
-**[익절률 비교 따라 하기 · 한글 자막 MP4](docs/media/strategy-comparison.mp4)**　·　**[주식 기능 전체 둘러보기 · 46초 MP4](artifacts/주가연구소-주식-시연.mp4)**
+**[익절률 비교 따라 하기 · 37초](https://johunsang.github.io/stock-replay/#compare)**　·　**[주식 기능 전체 둘러보기 · 46초](https://johunsang.github.io/stock-replay/#overview)**
 
 ## 무엇을 해볼까요?
 

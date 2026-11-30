@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#151320">
+  <meta name="description" content="주가연구소의 실제 화면으로 코스닥 거래대금 상위 종목 선정과 익절률 비교를 따라 해보세요.">
+  <title>영상 사용 가이드 · 주가연구소</title>
+  <style>
+    * { box-sizing:border-box }
+    :root { color-scheme:dark; background:#14121f; color:#f7f3ff; font:16px/1.55 system-ui,"Apple SD Gothic Neo",sans-serif }
+    body { max-width:1040px; padding:0 24px 40px; margin:auto }
+    header, nav { display:flex; align-items:center; justify-content:space-between; gap:14px }
+    header { min-height:70px; border-bottom:1px solid #48405b }
+    a { color:#a6f0d8; text-underline-offset:4px }
+    a:focus-visible,video:focus-visible { outline:3px solid #e9ceff; outline-offset:3px }
+    header a:first-child { color:#fff; text-decoration:none; font-weight:800 }
+    main { margin-top:32px }
+    h1 { margin:6px 0 8px; font-size:clamp(26px,4vw,44px); letter-spacing:-.045em; line-height:1.2 }
+    h2 { font-size:clamp(21px,3vw,30px); margin:0 0 8px }
+    p { margin:0 0 17px; color:#cec7db }
+    section { margin-bottom:44px; scroll-margin-top:20px }
+    video { display:block; width:100%; height:auto; border:1px solid #48405b; border-radius:12px; background:#0d0b14 }
+    nav { justify-content:flex-start; flex-wrap:wrap; margin:14px 0 }
+    small { color:#c7b8dc; font-size:13px }
+    footer { padding-top:14px; border-top:1px solid #48405b }
+    @media(max-width:600px){body{padding:0 14px 28px}header{min-height:56px}main{margin-top:22px}section{margin-bottom:28px}}
+  </style>
+</head>
+<body>
+  <header><a href="https://github.com/johunsang/stock-replay">주가연구소</a><a href="https://stock-replay-lab.johunsang.workers.dev/">웹 실험실 열기 ↗</a></header>
+  <main>
+    <section id="compare">
+      <small>공식 비교 · 37초 · 한글 자막</small>
+      <h1>익절률 5%와 10% 비교하기</h1>
+      <p>코스닥에서 전일 종가 1만 원 이상인 종목을 고르고, 1,000만 원으로 두 공식을 같은 244거래일에 검증합니다.</p>
+      <video controls playsinline preload="metadata" width="1440" height="864" poster="images/compare.png" aria-label="코스닥 익절률 비교 튜토리얼">
+        <source src="media/strategy-comparison.mp4" type="video/mp4">
+      </video>
+      <nav><a href="https://github.com/johunsang/stock-replay/blob/main/docs/web-guide.md">그림과 글로 따라 하기</a><a href="media/strategy-comparison.mp4" download>영상 다운로드</a></nav>
+    </section>
+    <section id="overview">
+      <small>기능 둘러보기 · 46초 · 한글 자막</small>
+      <h2>공식 편집부터 거래 재생까지</h2>
+      <p>지표를 고르고 매매 조건을 바꾼 뒤, 날짜별로 계좌와 체결 내역을 살펴보세요.</p>
+      <video controls playsinline preload="metadata" width="1440" height="900" poster="images/replay.png" aria-label="주가연구소 주식 기능 전체 시연">
+        <source src="https://raw.githubusercontent.com/johunsang/stock-replay/main/artifacts/주가연구소-주식-시연.mp4" type="video/mp4">
+      </video>
+      <nav><a href="https://github.com/johunsang/stock-replay/blob/main/docs/integrations.md">MCP와 API 연결 방법</a><a href="https://github.com/johunsang/stock-replay/blob/main/artifacts/주가연구소-주식-시연.mp4">영상 원본</a></nav>
+    </section>
+  </main>
+  <footer><a href="https://github.com/johunsang/stock-replay">GitHub 저장소</a></footer>
+</body>
+</html>

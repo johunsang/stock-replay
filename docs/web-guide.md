@@ -1,6 +1,6 @@
 # 웹 사용 가이드
 
-[주가연구소 열기](https://stock-replay-lab.johunsang.workers.dev/) · [첫 실험 예제](../README.md) · [익절률 비교 튜토리얼 MP4](media/strategy-comparison.mp4)
+[주가연구소 열기](https://stock-replay-lab.johunsang.workers.dev/) · [첫 실험 예제](../README.md) · [익절률 비교 튜토리얼 MP4](https://johunsang.github.io/stock-replay/#compare)
 
 ## 시장과 관심 종목
 
